@@ -2,8 +2,10 @@
 # Dépôt GitHub du site : pseudo/nom-du-dépôt. À adapter si le site réduit a son propre dépôt.
 backend:
   name: github
-  repo: mathyx972/madinmusik
+  repo: mathyx972/madinmusik-calendrier
   branch: main
+  # Identifie le projet Netlify pour la connexion, même ouvert depuis une adresse de déploiement ou madinmusik.fr
+  site_domain: madinmusik.netlify.app
   commit_messages:
     update: "Mise à jour : {{collection}}"
     uploadMedia: "Ajout du fichier {{path}}"

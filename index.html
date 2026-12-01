@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Madin Musik — Calendrier de l'Avent</title>
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <meta name="description" content="Calendrier de l'Avent Madin Musik : 24 sons du dancehall underground martiniquais (2003–2015), une case par jour du 1er au 24 décembre.">
+  <meta name="theme-color" content="#0C1113">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Madin Musik">
+  <meta property="og:title" content="Calendrier de l'Avent Madin Musik — 24 jours, 24 sons">
+  <meta property="og:description" content="Le dancehall underground martiniquais, 2003–2015. Une case s'ouvre chaque jour jusqu'au 24 décembre.">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=Caveat:wght@600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="calendrier">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+</defs></svg>
+
+<p class="ribbon"><span id="ribbonTxt">Calendrier de l'Avent : un son par jour jusqu'au 24 décembre</span> · <a href="#calendrier">Ouvrir le calendrier</a></p>
+<header class="header">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Madin Musik, accueil"><b>MADIN MUSIK</b><small>L'Otantik Style — depuis 2005</small></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#calendrier" class="cal-link">Le calendrier</a>
+      <a href="#contribuer">Contribuer</a>
+      <a href="#bientot" class="soon hide-m" data-soon="Les sons">Sons<small>bientôt</small></a>
+      <a href="#bientot" class="soon hide-m" data-soon="Les archives">Archives<small>bientôt</small></a>
+    </nav>
+    <a class="ig" data-ig href="https://www.instagram.com/madinmusik/" target="_blank" rel="noopener" aria-label="Madin Musik sur Instagram"><svg><use href="#i-ig"/></svg></a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- EN-TÊTE : le calendrier de l'Avent, animé, directement sur l'accueil -->
+  <section class="hero cal-hero" id="top-cal" aria-labelledby="calT">
+    <canvas class="sparkles" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <p class="label kick">Calendrier de l'Avent · 1er → 24 décembre</p>
+      <h1 id="calT">24 jours. <span>24 sons.</span></h1>
+      <p class="lead">Le dancehall underground martiniquais, 2003 – 2015. Une porte s'ouvre chaque jour à minuit, heure de Martinique : ouvre-la pour lancer le clip.</p>
+      <div class="count" id="count" aria-live="off">
+        <p class="count-lbl" id="countLbl">La 1re case s'ouvre dans</p>
+        <div class="cbox" id="cDbox"><b id="cD">00</b><small>jours</small></div><span class="count-sep" id="cDsep">:</span>
+        <div class="cbox"><b id="cH">00</b><small>heures</small></div><span class="count-sep">:</span>
+        <div class="cbox"><b id="cM">00</b><small>min</small></div><span class="count-sep">:</span>
+        <div class="cbox"><b id="cS">00</b><small>sec</small></div>
+      </div>
+      <div class="hero-acts"><a class="btn" href="#calendrier">Ouvrir la case du jour <svg class="go"><use href="#i-arrow"/></svg></a><a class="btn ghost" data-ig href="https://www.instagram.com/madinmusik/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>Suivre @madinmusik</a></div>
+      <div class="progress" id="prog"><div class="bar"><i></i></div><p><span id="progTxt">0 / 24 cases ouvertes</span><span>Jusqu'au 24 déc.</span></p></div>
+    </div>
+  </section>
+
+  <div class="wrap cal-layout" id="calendrier">
+    <section aria-labelledby="doorsT">
+      <h2 id="doorsT" class="label" style="color:var(--gris);margin-bottom:14px">Les 24 portes</h2>
+      <div class="doors" id="doors"></div>
+      <p class="doors-note">Les portes fermées s'ouvrent le jour de leur numéro · celle qui frappe, c'est la case du jour</p>
+    </section>
+    <aside class="stage" id="stage" aria-label="Le clip">
+      <div class="tv">
+        <span class="ant"><i></i></span>
+        <div class="tv-body">
+          <div class="screen" id="tvScreen"></div>
+          <div class="panel"><span class="knob" aria-hidden="true"></span><span class="grille"><i></i><i></i><i></i><i></i><i></i></span><span class="led"></span><span class="knob" aria-hidden="true"></span></div>
+        </div>
+        <div class="tv-feet"><i></i><i></i></div>
+      </div>
+      <div class="info" aria-live="polite">
+        <p class="label lbl" id="infoLbl"></p>
+        <h2 id="infoTitle"></h2>
+        <p class="who" id="infoWho"></p>
+        <p class="txt" id="infoTxt" hidden></p>
+        <div id="infoAudio"></div>
+        <div class="acts" id="infoActs"></div>
+        <p class="tagline hand" id="infoTag" hidden>Tag la personne à qui ce son te fait penser, ou avec qui tu as dansé dessus.</p>
+        <div class="nav2"><button type="button" id="prevDay" disabled><svg><use href="#i-left"/></svg>Jour précédent</button><button type="button" id="nextDay" disabled>Jour suivant<svg><use href="#i-right"/></svg></button></div>
+      </div>
+    </aside>
+  </div>
+
+
+  <!-- CONTRIBUER -->
+  <section class="sec paper" id="contribuer" aria-labelledby="contribT">
+    <div class="wrap contrib">
+      <div class="intro">
+        <p class="label" style="color:var(--rouge);margin-bottom:12px">Le répertoire, ensemble</p>
+        <h2 id="contribT">Aide-nous à écrire l'histoire du dancehall <span class="mark">underground</span></h2>
+        <p>Entre le ragga et le shatta, toute une époque de sons martiniquais n'a jamais été vraiment répertoriée. Tu as un titre, un riddim, une mixtape, un flyer ou un souvenir ? Raconte-le-nous.</p>
+        <ul>
+          <li>Un son ou un riddim, avec l'artiste et l'année si tu les connais</li>
+          <li>Un lien vers le clip, une vidéo ou une mixtape</li>
+          <li>Une soirée, un sound system, un souvenir</li>
+          <li>Une correction sur un son du calendrier</li>
+        </ul>
+        <p class="hand-note hand">Chaque info vérifiée rejoint le répertoire, créditée à ton pseudo.</p>
+      </div>
+      <form class="card" id="contribForm" name="contribution" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="contribution">
+        <p class="hp"><label>Ne pas remplir : <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <div class="f"><span id="typeLbl" style="font:600 13px/1.2 var(--f-cond);letter-spacing:.12em;text-transform:uppercase;color:#4a453c">Tu proposes…</span>
+          <div class="types" role="radiogroup" aria-labelledby="typeLbl">
+            <label><input type="radio" name="type" value="Un son" checked>Un son</label>
+            <label><input type="radio" name="type" value="Un riddim">Un riddim</label>
+            <label><input type="radio" name="type" value="Une mixtape">Une mixtape</label>
+            <label><input type="radio" name="type" value="Un souvenir">Un souvenir</label>
+            <label><input type="radio" name="type" value="Une correction">Une correction</label>
+          </div>
+        </div>
+        <div class="row">
+          <div class="f"><label for="titre">Titre ou riddim</label><input id="titre" name="titre" autocomplete="off" placeholder="Ex. : nom du son ou du riddim"></div>
+          <div class="f"><label for="artiste">Artiste(s)</label><input id="artiste" name="artiste" autocomplete="off"></div>
+        </div>
+        <div class="row">
+          <div class="f"><label for="annee">Année <small>(même approximative)</small></label><input id="annee" name="annee" inputmode="numeric" placeholder="Ex. : 2008"></div>
+          <div class="f"><label for="lien">Lien <small>(YouTube, SoundCloud…)</small></label><input id="lien" name="lien" type="url" inputmode="url" placeholder="https://"></div>
+        </div>
+        <div class="f"><label for="message">Ce que tu sais, ce que tu te rappelles</label><textarea id="message" name="message" placeholder="Le producteur, la soirée où tu l'as entendu, la mixtape où il passait…"></textarea></div>
+        <div class="row">
+          <div class="f"><label for="pseudo">Ton pseudo</label><input id="pseudo" name="pseudo" autocomplete="nickname"></div>
+          <div class="f"><label for="email">E-mail <small>(facultatif, pour te recontacter)</small></label><input id="email" name="email" type="email" autocomplete="email" inputmode="email"></div>
+        </div>
+        <label class="check"><input type="checkbox" name="accord" value="oui">J'accepte que Madin Musik utilise ces informations pour documenter le répertoire, et me crédite sous mon pseudo si elles sont publiées.</label>
+        <button class="btn" type="submit" style="width:100%"><svg><use href="#i-arrow"/></svg>Envoyer ma contribution</button>
+        <p class="form-msg" id="formMsg" role="alert"></p>
+      </form>
+      <div class="card thanks" id="thanks" tabindex="-1" hidden style="background:#fffdf7;border:1px solid #e0d5bf;box-shadow:8px 8px 0 var(--jaune)">
+        <h3>Mèsi an chay !</h3>
+        <p>Ta contribution est bien arrivée. On la vérifie, puis elle rejoint le répertoire du dancehall underground.</p>
+        <p id="thanksNote" style="font-size:14px;color:var(--rouge)"></p>
+        <button class="btn dark" type="button" id="again">Proposer autre chose</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIENTÔT -->
+  <section class="sec" id="bientot" aria-labelledby="soonT">
+    <div class="wrap">
+      <div class="sec-head"><h2 id="soonT">Le reste <span class="y">arrive.</span></h2><p>Madin Musik rouvre en douceur avec le calendrier. Les autres rubriques ouvrent dans les prochaines semaines.</p></div>
+      <div class="soon-grid">
+        <div class="soon-card"><span class="badge">Bientôt disponible</span><h3>Les sons</h3><p>Tous les morceaux, albums et mixtapes, classés par genre et par époque.</p></div>
+        <div class="soon-card"><span class="badge">Bientôt disponible</span><h3>Les archives</h3><p>2005 – 2015 : flyers, photos, vidéos et souvenirs de l'époque du site.</p></div>
+        <div class="soon-card"><span class="badge">Bientôt disponible</span><h3>Les artistes</h3><p>Portraits, interviews et fiches des voix du dancehall martiniquais.</p></div>
+        <div class="soon-card"><span class="badge">Bientôt disponible</span><h3>Madin ID</h3><p>Tu connais l'air ? Retrouve le titre, l'artiste et l'histoire du son.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section class="sec light" aria-labelledby="aboutT">
+    <div class="wrap about">
+      <div><p class="label" style="color:var(--rouge)">L'Otantik Style</p><h2 id="aboutT" style="font:400 clamp(40px,5vw,64px)/.92 var(--f-titre);text-transform:uppercase;margin-top:10px">Madin Musik, depuis 2005</h2>
+        <p style="color:#4a453c">Pendant dix ans, Madin Musik a suivi la scène dancehall underground de Martinique : les sons, les soirées, les mixtapes et les artistes de la relève. Le site revient pour rassembler cette mémoire, avec vous.</p></div>
+      <div class="stat"><b style="color:var(--encre)">52 640</b><span style="color:#3f3a33">visiteurs uniques en août 2010</span><small style="color:#7d7566">Source : audit d'audience, mars 2011</small></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot">
+      <div><a href="#top" class="logo"><b>MADIN MUSIK</b><small>L'Otantik Style</small></a><p>Le son de la Martinique, la mémoire de ses musiques.</p></div>
+      <nav aria-label="Pied de page"><a href="#calendrier">Le calendrier de l'Avent</a><a href="#contribuer">Contribuer</a><a data-ig href="https://www.instagram.com/madinmusik/" target="_blank" rel="noopener">Instagram @madinmusik</a><a id="fbLink" href="#" target="_blank" rel="noopener" hidden>Facebook</a><span id="mailLink" style="font:500 14px var(--f-texte);color:#bdb8ad;padding:6px 0;user-select:all" hidden></span></nav>
+    </div>
+    <div class="copy"><span>© Madin Musik · depuis 2005</span><span>L'Otantik Style — toujours<span class="flag" aria-hidden="true"><i style="background:var(--rouge)"></i><i style="background:var(--jaune)"></i><i style="background:var(--vert)"></i></span></span></div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+# Administration du site réduit Madin Musik (calendrier de l'Avent)
+# Dépôt GitHub du site : pseudo/nom-du-dépôt. À adapter si le site réduit a son propre dépôt.
+backend:
+  name: github
+  repo: mathyx972/madinmusik
+  branch: main
+  commit_messages:
+    update: "Mise à jour : {{collection}}"
+    uploadMedia: "Ajout du fichier {{path}}"
+
+locale: fr
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: calendrier
+    label: "🎁 Calendrier de l'Avent"
+    description: "Les 24 sons sont déjà programmés (titre, artiste, année, clip YouTube) et restent cachés jusqu'à minuit, heure de Martinique, le jour de leur case. Chaque jour, ajoute juste le lien du Reel Instagram. Remplis les autres champs seulement pour corriger le programme."
+    editor: { preview: false }
+    files:
+      - name: calendrier
+        label: "Les 24 cases"
+        file: "content/calendrier.json"
+        fields:
+          - { label: "Année", name: annee, widget: number, value_type: int, default: 2026 }
+          - label: "Cases"
+            name: items
+            widget: list
+            min: 24
+            max: 24
+            summary: "Jour {{fields.jour}} · {{fields.titre}}"
+            fields:
+              - { label: "Jour (1 à 24)", name: jour, widget: number, value_type: int, min: 1, max: 24 }
+              - { label: "Programme pré-rempli", name: programme, widget: hidden }
+              - { label: "Titre du son ou du riddim", name: titre, widget: string, required: false, hint: "Les 24 sons sont déjà programmés. Ne remplis ce champ que pour corriger le titre prévu." }
+              - { label: "Artiste(s)", name: artiste, widget: string, required: false }
+              - { label: "Année de sortie", name: annee, widget: string, required: false }
+              - { label: "Clip YouTube (version complète, se lance dans la petite télé)", name: youtube, widget: string, required: false, hint: "Colle simplement le lien YouTube." }
+              - { label: "Lien de la vidéo Instagram du jour", name: instagram, widget: string, required: false, hint: "À ajouter chaque jour : le lien du Reel publié sur @madinmusik." }
+              - { label: "Fichier audio (facultatif)", name: audio, widget: file, required: false }
+              - { label: "Autre lien d'écoute (SoundCloud, Audiomack…)", name: ecoute, widget: string, required: false }
+              - { label: "Image (facultatif : sinon l'image du clip YouTube)", name: image, widget: image, required: false }
+              - { label: "Petit texte (histoire du son, riddim, producteur…)", name: texte, widget: text, required: false }
+
+  - name: site
+    label: "⚙️ Réglages"
+    editor: { preview: false }
+    files:
+      - name: site
+        label: "Bandeau et liens"
+        file: "content/site.json"
+        fields:
+          - { label: "Texte du bandeau jaune (tout en haut)", name: bandeau, widget: string }
+          - { label: "Lien Instagram", name: instagram, widget: string }
+          - { label: "Lien Facebook", name: facebook, widget: string, required: false }
+          - { label: "E-mail de contact (affiché en pied de page)", name: email, widget: string, required: false }
